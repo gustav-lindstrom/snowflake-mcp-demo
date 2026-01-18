@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "Snowflake MCP Server": {
+      "url": "https://<ORGNAME>-<ACCOUNTNAME>.snowflakecomputing.com/api/v2/databases/ERP_DB/schemas/public/mcp-servers/DEMO_MCP_SERVER",
+          "headers": {
+            "Authorization": "Bearer <SNOWFLAKE_TOKEN_HERE>"
+          }
+    }
+  }
+}
